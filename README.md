@@ -1,4 +1,3 @@
-# Student-Management-System
 # Student Management System
 
 The **Student Management System** is a simple Python program that allows users to manage a list of students. It provides options to view, add, search, and remove student records. This script is interactive, user-friendly, and provides error handling for invalid inputs.
@@ -139,7 +138,7 @@ You can modify the script to:
 
 ## Credits
 - **Developed By**: code-projects.org
-- **Modified and Improved By**: [Your Name]
+- **Modified and Improved By**: Tabish Ahmad
 
 ---
 
